@@ -20,16 +20,14 @@ Meu objetivo é unir minha experiência prática em TI com desenvolvimento de so
 
 ---
 
-## 🚀 Atualmente
+## 🚀 Atualmente estudando e construindo
 
-Estou direcionando meus estudos e projetos principalmente para:
-
-* 🐍 Python
-* 🌐 Desenvolvimento Web
-* 📱 Desenvolvimento Mobile
+* 🐍 Python e desenvolvimento backend
+* 🌐 Desenvolvimento Web e Mobile
 * 🔧 Automação
-* 🌐 Redes e Infraestrutura
+* 🌐 Redes de Computadores e Infraestrutura
 * 🐧 Linux
+* 🔐 Segurança da Informação
 * 🤖 Inteligência Artificial
 * 🔀 Git e GitHub
 
@@ -39,27 +37,27 @@ Estou direcionando meus estudos e projetos principalmente para:
 
 ### Linguagens
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
-![CSharp](https://img.shields.io/badge/C%23-239120?style=for-the-badge\&logo=csharp\&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge\&logo=postgresql\&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![CSharp](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 
 ### Desenvolvimento
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge\&logo=vite\&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 ### Ferramentas e ambiente
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)
-![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge\&logo=windows\&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)
 
 ---
 
@@ -67,11 +65,9 @@ Estou direcionando meus estudos e projetos principalmente para:
 
 ### 🖥️ CST Portal
 
-Projeto web recente desenvolvido com **TypeScript, React e Vite**.
+Projeto web desenvolvido com **TypeScript, React e Vite**, relacionado a um portal interno.
 
-É um dos projetos que melhor representa minha evolução atual em desenvolvimento de aplicações e construção de soluções próprias.
-
-🔗 **[Ver projeto no GitHub](https://github.com/ChesYii19/CST-Portal-Recovery)**
+É um dos projetos que melhor representa minha evolução atual em desenvolvimento de aplicações e construção de soluções próprias. O repositório é privado, então este destaque fica como registro do trabalho, sem link público.
 
 ---
 
@@ -79,7 +75,7 @@ Projeto web recente desenvolvido com **TypeScript, React e Vite**.
 
 Aplicação mobile desenvolvida com **React Native + Expo + TypeScript**.
 
-O projeto trabalha com autenticação, navegação, consumo de API REST, gerenciamento de estado com Redux Toolkit, persistência local e interface responsiva.
+O projeto trabalha com autenticação, navegação, consumo de API REST, gerenciamento de estado com Redux Toolkit, persistência local e interface responsiva — um exercício completo de como um app mobile se conecta a um serviço e mantém dados no aparelho.
 
 **Tecnologias:** React Native • Expo • TypeScript • Redux Toolkit • Axios • AsyncStorage • NativeWind
 
@@ -91,7 +87,7 @@ O projeto trabalha com autenticação, navegação, consumo de API REST, gerenci
 
 Projeto front-end desenvolvido utilizando **HTML, CSS e JavaScript puro**.
 
-A aplicação consome uma API REST e implementa carregamento dinâmico de dados, filtros, paginação, tema claro/escuro e tratamento de erros.
+A aplicação consome uma API REST e implementa carregamento dinâmico de dados, filtros, paginação, tema claro/escuro e tratamento de erros — a base de como uma interface conversa com uma API sem framework no meio.
 
 **Tecnologias:** HTML5 • CSS3 • JavaScript • REST API • DOM
 
@@ -115,26 +111,9 @@ Além dos projetos destacados, meu GitHub reúne estudos e experimentos relacion
 
 ---
 
-## 📖 Atualmente estudando
-
-```text
-Python
-Redes de Computadores
-Segurança da Informação
-Desenvolvimento de Software
-Linux
-Git & GitHub
-Automação
-Inteligência Artificial
-```
-
----
-
 ## 🎯 Objetivo profissional
 
-Estou buscando crescer na área de **Tecnologia da Informação**, especialmente em posições relacionadas a:
-
-**Suporte Técnico • Infraestrutura • Redes/NOC • Automação • Desenvolvimento**
+Minha base é **suporte técnico, infraestrutura e redes/NOC**, e minha direção de crescimento é **desenvolvimento de software e automação**.
 
 Quero continuar transformando experiência prática em TI em soluções cada vez mais técnicas, automatizadas e eficientes.
 
